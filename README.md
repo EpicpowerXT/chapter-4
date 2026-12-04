@@ -18,4 +18,5 @@ Server Online
 
 ภาพแสดงสถานะระบบตอนจำลองการล่ม (Offline)
 Server Offline ```
-![Uploading Screenshot 2026-12-04 095449.png…]()
+<img width="1917" height="655" alt="Screenshot 2026-12-04 095449" src="https://github.com/user-attachments/assets/ba996781-9a17-490c-beee-083a1dc00e4b" />
+
